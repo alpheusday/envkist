@@ -2,7 +2,7 @@ import { createResolve } from "#/functions/resolve";
 
 declare const Deno: {
     env: {
-        get(name: string): string | undefined;
+        get: (name: string) => string | undefined;
     };
 };
 

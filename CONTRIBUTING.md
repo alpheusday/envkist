@@ -32,7 +32,7 @@ just i
 
 ### Formatting
 
-This command will format the code.
+This command will format the code with Oxfmt.
 
 ```sh
 just fmt
@@ -40,7 +40,7 @@ just fmt
 
 ### Linting
 
-This command will lint the code.
+This command runs Oxlint with fixes and type checking through `tsrs`.
 
 ```sh
 just lint

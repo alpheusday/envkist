@@ -30,7 +30,5 @@ const pluginInject = (): Plugin => {
 
 export default defineConfig({
     input: "./src/index.ts",
-    plugins: [
-        pluginInject(),
-    ],
+    plugins: [pluginInject()],
 });

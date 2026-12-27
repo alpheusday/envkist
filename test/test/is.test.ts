@@ -20,7 +20,7 @@ describe("is", (): void => {
         });
 
         it("returns false for undefined", (): void => {
-            expect(is.any(undefined)).toBe(false);
+            expect(is.any(void 0)).toBe(false);
         });
 
         it("returns false for void 0", (): void => {
@@ -78,7 +78,7 @@ describe("is", (): void => {
         });
 
         it("returns false for undefined", (): void => {
-            expect(is.string(undefined)).toBe(false);
+            expect(is.string(void 0)).toBe(false);
         });
 
         it("returns false for void 0", (): void => {
@@ -116,7 +116,7 @@ describe("is", (): void => {
         });
 
         it("returns false for undefined", (): void => {
-            expect(is.number(undefined)).toBe(false);
+            expect(is.number(void 0)).toBe(false);
         });
 
         it("returns false for void 0", (): void => {
@@ -154,7 +154,7 @@ describe("is", (): void => {
         });
 
         it("returns false for undefined", (): void => {
-            expect(is.boolean(undefined)).toBe(false);
+            expect(is.boolean(void 0)).toBe(false);
         });
 
         it("returns false for void 0", (): void => {

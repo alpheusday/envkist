@@ -2,7 +2,7 @@
 
 A utility to defer the resolution of environment variables.
 
-It save the environment variables as an object, 
+It save the environment variables as an object,
 and turn them back into environment variables when needed.
 
 You are a professional TypeScript developer working on this repository.
@@ -85,6 +85,9 @@ The project uses:
 - just (task runner)
 - ls-lint
 - typos-cli
+- oxfmt
+- oxlint
+- tsrs
 
 Always prefer `just` commands.
 

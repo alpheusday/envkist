@@ -3,20 +3,12 @@ import { cjsPreset, dtsPreset, esmPreset } from "@apst/tsdown/presets";
 
 export default defineConfig(
     {
-        entry: [
-            "./src/**/*.ts",
-        ],
+        entry: ["./src/**/*.ts"],
         deps: {
-            neverBundle: [
-                "cloudflare:workers",
-            ],
+            neverBundle: ["cloudflare:workers"],
         },
         platform: "neutral",
         unbundle: true,
     },
-    [
-        esmPreset(),
-        cjsPreset(),
-        dtsPreset(),
-    ],
+    [esmPreset(), cjsPreset(), dtsPreset()],
 );
