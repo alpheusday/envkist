@@ -51,19 +51,23 @@ const createInject: CreateInject = (
     accessor: InjectAccessor,
 ): InjectFunction => {
     return (value: EnvValue): string => {
-        if (value.kind === "string") {
-            return injectString(accessor, value.name, value.fallback);
-        }
+        switch (value.kind) {
+            case "string": {
+                return injectString(accessor, value.name, value.fallback);
+            }
 
-        if (value.kind === "number") {
-            return injectNumber(accessor, value.name, value.fallback);
-        }
+            case "number": {
+                return injectNumber(accessor, value.name, value.fallback);
+            }
 
-        if (value.kind === "boolean") {
-            return injectBoolean(accessor, value.name, value.fallback);
-        }
+            case "boolean": {
+                return injectBoolean(accessor, value.name, value.fallback);
+            }
 
-        throw new Error(`Unknown value kind: ${JSON.stringify(value)}`);
+            default: {
+                throw new Error(`Unknown value kind: ${JSON.stringify(value)}`);
+            }
+        }
     };
 };
 

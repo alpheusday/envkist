@@ -3,27 +3,33 @@
     "version": "0.2.0",
     "description": "A utility to defer the resolution of environment variables",
     "keywords": [
-        "envkist",
-        "env",
         "defer",
+        "env",
+        "envkist",
+        "javascript",
+        "js",
         "resolution",
         "ts",
-        "typescript",
-        "js",
-        "javascript"
+        "typescript"
     ],
     "homepage": "https://github.com/alpheusday/envkist",
     "bugs": "https://github.com/alpheusday/envkist/issues",
-    "repository": {
-        "type": "git",
-        "url": "https://github.com/alpheusday/envkist.git",
-        "directory": "package"
-    },
     "license": "MIT",
     "author": {
         "name": "Alpheus",
         "email": "contact@alphe.us"
     },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/alpheusday/envkist.git",
+        "directory": "package"
+    },
+    "files": [
+        "dist"
+    ],
+    "main": "./dist/node.js",
+    "module": "./dist/node.mjs",
+    "types": "./dist/node.d.ts",
     "exports": {
         ".": {
             "types": "./dist/node.d.ts",
@@ -40,11 +46,5 @@
             "require": "./dist/*.js"
         },
         "./package.json": "./package.json"
-    },
-    "main": "./dist/node.js",
-    "module": "./dist/node.mjs",
-    "types": "./dist/node.d.ts",
-    "files": [
-        "dist"
-    ]
+    }
 }

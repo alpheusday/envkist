@@ -37,7 +37,5 @@ const pluginResolve = (): Plugin => {
 
 export default defineConfig({
     input: "./src/index.ts",
-    plugins: [
-        pluginResolve(),
-    ],
+    plugins: [pluginResolve()],
 });

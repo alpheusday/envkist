@@ -42,13 +42,13 @@ const testResolve = (spec: ResolveSpec): void => {
 
         afterEach((): void => {
             for (const key of Object.keys(INITIAL_ENV)) {
-                envControl.set(key, undefined);
+                envControl.set(key, void 0);
             }
         });
 
         describe("string kind", (): void => {
             it("returns undefined when env var is missing and no fallback", (): void => {
-                envControl.set(STRING_MISSING, undefined);
+                envControl.set(STRING_MISSING, void 0);
 
                 const result: string | undefined = resolve(
                     env.string(STRING_MISSING),
@@ -58,7 +58,7 @@ const testResolve = (spec: ResolveSpec): void => {
             });
 
             it("returns fallback when env var is missing", (): void => {
-                envControl.set(STRING_MISSING, undefined);
+                envControl.set(STRING_MISSING, void 0);
 
                 const result: string = resolve(
                     env.string(STRING_MISSING, "fallback-secret"),
@@ -86,7 +86,7 @@ const testResolve = (spec: ResolveSpec): void => {
 
         describe("number kind", (): void => {
             it("returns undefined when env var is missing and no fallback", (): void => {
-                envControl.set(NUMBER_MISSING, undefined);
+                envControl.set(NUMBER_MISSING, void 0);
 
                 const result: number | undefined = resolve(
                     env.number(NUMBER_MISSING),
@@ -96,7 +96,7 @@ const testResolve = (spec: ResolveSpec): void => {
             });
 
             it("returns fallback when env var is missing", (): void => {
-                envControl.set(NUMBER_MISSING, undefined);
+                envControl.set(NUMBER_MISSING, void 0);
 
                 const result: number = resolve(
                     env.number(NUMBER_MISSING, 5000),
@@ -140,7 +140,7 @@ const testResolve = (spec: ResolveSpec): void => {
 
         describe("boolean kind", (): void => {
             it("returns undefined when env var is missing and no fallback", (): void => {
-                envControl.set(BOOLEAN_MISSING, undefined);
+                envControl.set(BOOLEAN_MISSING, void 0);
 
                 const result: boolean | undefined = resolve(
                     env.boolean(BOOLEAN_MISSING),
@@ -150,7 +150,7 @@ const testResolve = (spec: ResolveSpec): void => {
             });
 
             it("returns fallback when env var is missing", (): void => {
-                envControl.set(BOOLEAN_MISSING, undefined);
+                envControl.set(BOOLEAN_MISSING, void 0);
 
                 const result: boolean = resolve(
                     env.boolean(BOOLEAN_MISSING, true),
